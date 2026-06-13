@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Saraswati's Kitchen | Healthy Millet Foods, Made with Love</title>
+  <meta name="description" content="Healthy handmade millet premixes, dosa batter, khapli atta, pancake mixes and gifting hampers from Saraswati's Kitchen." />
+  <link rel="icon" href="assets/logo.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Saraswati's Kitchen home">
+        <img src="assets/logo.svg" alt="Saraswati's Kitchen logo" />
+        <span>Saraswati's Kitchen</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#gifting">Gifting</a>
+        <a href="#story">Our Story</a>
+        <a href="#order">Order</a>
+        <a class="nav-cta" href="#order">Book Now</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-pad">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Wholesome • Homemade • Nourishing</p>
+        <h1>Healthy millet foods, made with love.</h1>
+        <p class="hero-text">Fresh batter, dosa premixes, millet pancake mixes, khapli atta and thoughtful healthy gifting hampers for modern Indian families.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#products">Explore Products</a>
+          <a class="btn secondary" href="#order">Place Dummy Order</a>
+        </div>
+        <div class="trust-row" aria-label="Product highlights">
+          <span>No added preservatives</span>
+          <span>Millet based</span>
+          <span>Handmade batches</span>
+        </div>
+      </div>
+      <div class="hero-art reveal">
+        <img src="assets/hero-kitchen.svg" alt="Illustration of Saraswati's Kitchen products and village kitchen mood" />
+      </div>
+    </section>
+
+    <section class="features section-pad slim">
+      <article>
+        <strong>Freshly Prepared</strong>
+        <p>Small-batch products made for easy home cooking.</p>
+      </article>
+      <article>
+        <strong>Family Friendly</strong>
+        <p>Dosa, idli, uttapam, appe, pancakes and cheela options.</p>
+      </article>
+      <article>
+        <strong>Healthy Gifting</strong>
+        <p>Thoughtful hampers for parents, kids and fitness-conscious families.</p>
+      </article>
+    </section>
+
+    <section class="section-pad" id="products">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Product Catalogue</p>
+        <h2>Best-selling dummy product range</h2>
+        <p>Replace the dummy photos, prices and availability anytime. The layout is ready for real product images.</p>
+      </div>
+      <div class="filter-bar reveal" role="tablist" aria-label="Product filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="premix">Dosa Premix</button>
+        <button class="filter" data-filter="kids">Kids Range</button>
+        <button class="filter" data-filter="flour">Flours</button>
+        <button class="filter" data-filter="fresh">Fresh</button>
+        <button class="filter" data-filter="gift">Gifting</button>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="gifting section-pad" id="gifting">
+      <div class="gift-card reveal">
+        <div>
+          <p class="eyebrow">Healthy Gifting</p>
+          <h2>Healthy Gifting, Heartfelt Living.</h2>
+          <p>Curated hampers with khapli atta, ten-grain flour, pancake mixes and dosa premixes. Perfect for thoughtful family gifting during festivals, house visits and wellness occasions.</p>
+          <a class="btn primary" href="#order">Enquire for Hamper</a>
+        </div>
+        <img src="assets/hamper.svg" alt="Dummy healthy gifting hamper image" />
+      </div>
+    </section>
+
+    <section class="section-pad story" id="story">
+      <div class="story-img reveal">
+        <img src="assets/pattern.svg" alt="Soft handmade pattern" />
+      </div>
+      <div class="story-copy reveal">
+        <p class="eyebrow">Brand Story</p>
+        <h2>The woman behind every batch.</h2>
+        <p>Saraswati's Kitchen is built around simple home-style food, traditional grains and practical mixes that make everyday cooking easier. The brand mood is warm, handmade and rooted in Indian kitchens.</p>
+        <p class="note">This is dummy website content. You can later add the real FSSAI number, address, customer photos, testimonials and exact delivery areas.</p>
+        <div class="stats">
+          <span><b>10+</b> Product ideas</span>
+          <span><b>200g</b> Premix packs</span>
+          <span><b>1kg</b> Fresh batter</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad order-section" id="order">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Book Your Order</p>
+        <h2>Simple dummy order form</h2>
+        <p>This form works on the website front-end. It creates a ready WhatsApp-style order message you can copy.</p>
+      </div>
+      <div class="order-wrap reveal">
+        <form id="orderForm" class="order-form">
+          <label>
+            Your Name
+            <input type="text" id="customerName" placeholder="Enter name" required />
+          </label>
+          <label>
+            Mobile Number
+            <input type="tel" id="customerPhone" placeholder="Enter phone number" required />
+          </label>
+          <label>
+            Delivery Area
+            <input type="text" id="customerArea" placeholder="Greater Noida / Gurgaon / Other" />
+          </label>
+          <label>
+            Select Product
+            <select id="orderProduct"></select>
+          </label>
+          <label>
+            Quantity
+            <input type="number" id="orderQty" min="1" value="1" />
+          </label>
+          <label>
+            Notes
+            <textarea id="orderNotes" rows="4" placeholder="Example: Need by Sunday morning"></textarea>
+          </label>
+          <button class="btn primary" type="submit">Create Order Message</button>
+        </form>
+        <aside class="order-output" aria-live="polite">
+          <h3>Order Message</h3>
+          <pre id="orderMessage">Fill the form and your order message will appear here.</pre>
+          <button class="btn secondary" id="copyOrder" type="button">Copy Message</button>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <img src="assets/logo.svg" alt="Saraswati's Kitchen logo" />
+      <p>Saraswati's Kitchen</p>
+    </div>
+    <p>Dummy website for preview. Replace product images, phone number, delivery address and legal details before publishing.</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
